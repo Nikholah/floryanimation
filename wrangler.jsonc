@@ -1,0 +1,13 @@
+// Cloudflare Workers : site 100 % statique servi depuis dist/ (aucun code serveur).
+// Le nom doit rester celui du Worker créé dans le tableau de bord (floryanimation).
+{
+    "name": "floryanimation",
+    "compatibility_date": "2026-12-01",
+    "assets": {
+        "directory": "./dist",
+        // /spectacles sert spectacles.html, et /spectacles.html y redirige
+        "html_handling": "auto-trailing-slash",
+        // Adresse inconnue : dist/404.html avec un code 404
+        "not_found_handling": "404-page"
+    }
+}

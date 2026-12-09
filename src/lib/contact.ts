@@ -9,13 +9,12 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/floryanimation/';
 export const YOUTUBE_URL = 'https://www.youtube.com/@amzell2790';
 
 /**
- * Clé d'accès Web3Forms (formulaire de devis).
- * À générer sur https://web3forms.com avec l'adresse floryanimation@free.fr, puis à coller ici.
+ * Clé d'accès Web3Forms (formulaires Devis et Avis), formulaire « Site Flory Animation »
+ * du compte Web3Forms floryanimation@free.fr (créé le 2026-12-09) : les envois arrivent sur cette adresse.
  * Cette clé est publique par conception : elle peut figurer dans le code.
- * Tant qu'elle est vide, le formulaire ouvre un email prérempli à la place (repli).
+ * Si elle est vide, le formulaire ouvre un email prérempli à la place (repli).
  */
-// TODO : coller la clé Web3Forms
-export const WEB3FORMS_ACCESS_KEY = '';
+export const WEB3FORMS_ACCESS_KEY = 'db136bad-fd5e-4e1f-a2e0-d7587c72aa9e';
 
 /**
  * Lien direct pour laisser un avis Google, à renseigner une fois la fiche Google Business Profile créée.

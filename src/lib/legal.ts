@@ -10,8 +10,8 @@ export const LEGAL = {
     // Adresse complète du siège : à confirmer avec la cliente (affichée seulement si elle le souhaite).
     // TODO : adresse postale du siège (rue)
     siegeVille: 'Saint-Étienne (42000)',
-    // TODO : nom de la directrice ou du directeur de la publication (en général la présidente ou le président de l'association)
-    directeurPublication: '',
+    // Directrice de la publication, communiquée par Nicolas le 2026-12-09.
+    directeurPublication: 'Anne Marie Zellag',
 };
 
 /**

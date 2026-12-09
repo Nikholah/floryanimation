@@ -11,6 +11,16 @@ export default defineConfig({
     build: {
         format: 'preserve',
     },
+    vite: {
+        define: {
+            // Vrai pendant un build Cloudflare (Workers Builds définit WORKERS_CI=1, Cloudflare Pages CF_PAGES=1) :
+            // liens sans « .html » (src/lib/url.ts) et hébergeur des mentions légales (src/lib/legal.ts).
+            // CLOUDFLARE=1 force ce mode en local (npx wrangler deploy depuis le PC).
+            'import.meta.env.CLOUDFLARE': JSON.stringify(
+                ['CLOUDFLARE', 'WORKERS_CI', 'CF_PAGES'].some((v) => process.env[v] === '1'),
+            ),
+        },
+    },
     // Polices de la charte (étape 14) : téléchargées au build depuis Fontsource et servies par le site lui-même
     // (aucune requête vers Google ou un CDN chez le visiteur). Utilisées via les variables CSS de global.css.
     fonts: [

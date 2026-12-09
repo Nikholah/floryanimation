@@ -8,3 +8,6 @@ Thumbs.db
 
 # Réglages locaux du déploiement sur le NAS (npm run deploy:nas)
 deploy-nas.config.json
+
+# Cache local de Wrangler (npx wrangler dev)
+.wrangler/

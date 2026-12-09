@@ -15,11 +15,17 @@ export const LEGAL = {
 };
 
 /**
- * Hébergeur actuel du site. À mettre à jour lors de la migration vers Cloudflare
- * (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis).
+ * Hébergeur du site, selon l'endroit où il est construit : Cloudflare (Workers), sinon GitHub Pages.
+ * Quand GitHub Pages sera désactivé, ne garder que Cloudflare.
  */
-export const HEBERGEUR = {
-    nom: 'GitHub, Inc. (service GitHub Pages)',
-    adresse: '88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis',
-    site: 'https://github.com',
-};
+export const HEBERGEUR = import.meta.env.CLOUDFLARE
+    ? {
+          nom: 'Cloudflare, Inc. (service Cloudflare Workers)',
+          adresse: '101 Townsend Street, San Francisco, CA 94107, États-Unis',
+          site: 'https://www.cloudflare.com',
+      }
+    : {
+          nom: 'GitHub, Inc. (service GitHub Pages)',
+          adresse: '88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis',
+          site: 'https://github.com',
+      };
